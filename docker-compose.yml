@@ -1,0 +1,34 @@
+# Development container for the lockfile-guard CLI. Docker is never required to
+# build, test, or run the project locally; this file only pins a reproducible
+# shell with the tool installed and a mounted workspace for scanning.
+services:
+  guard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: lockfile-guard:0.1.0
+    command: ["scan", "examples/npm-app/package-lock.json", "--no-vulns", "--format", "table"]
+    working_dir: /work
+    environment:
+      LOCKFILE_GUARD_CACHE_DIR: /cache/osv
+      LOCKFILE_GUARD_FAIL_ON: high
+      LOCKFILE_GUARD_LOG_LEVEL: INFO
+    volumes:
+      - ./:/work:ro
+      - guard-cache:/cache
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "lockfile-guard", "--help"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    restart: "no"
+
+volumes:
+  guard-cache:
+    driver: local
