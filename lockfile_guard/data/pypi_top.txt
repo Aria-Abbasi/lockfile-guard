@@ -1,0 +1,123 @@
+# lockfile-guard typosquat corpus - PyPI
+# provenance: Curated allowlist of the most-deployed PyPI distributions, assembled from
+#   public 2023 download rankings (pypistats.org top packages) and the dependency sets of
+#   widely deployed frameworks. Entries are canonical registry names, de-duplicated after
+#   PEP 503 normalisation. It is a curated baseline, not a mirror of the full index.
+# generated: 2023-08-05
+# count: 1083
+# alias: bs4=beautifulsoup4
+# alias: sklearn=scikit-learn
+# alias: skimage=scikit-image
+# alias: pytorch=torch
+#
+# Format: '#' lines are metadata or comments; remaining whitespace-separated tokens are
+# package names. scripts/build_corpus.py validates and extends this file.
+absl-py aio-pika aiobotocore aiocache aiofiles aioftp aiohappyeyeballs aiohttp aiohttp-apispec aiohttp-cors
+aiohttp-jinja2 aiohttp-socks aiokafka aiomysql aioodbc aiopg aioredis aioresponses aiormq aiosignal
+aiosqlite alabaster alembic alive-progress altair amqp annotated-types ansible ansible-core ansible-lint
+anyio apache-airflow apache-airflow-providers-amazon apache-airflow-providers-celery apache-airflow-providers-databricks apache-airflow-providers-docker apache-airflow-providers-ftp apache-airflow-providers-google apache-airflow-providers-grpc apache-airflow-providers-hashicorp
+apache-airflow-providers-http apache-airflow-providers-jdbc apache-airflow-providers-kubernetes apache-airflow-providers-microsoft-azure apache-airflow-providers-mysql apache-airflow-providers-oracle apache-airflow-providers-postgres apache-airflow-providers-redis apache-airflow-providers-salesforce apache-airflow-providers-sftp
+apache-airflow-providers-slack apache-airflow-providers-snowflake apache-airflow-providers-sqlite apache-airflow-providers-ssh apache-airflow-providers-trino apache-airflow-providers-vertica apache-airflow-providers-yandex apache-airflow-providers-zendesk apispec appdirs
+appnope apscheduler argon2-cffi argon2-cffi-bindings ariadne arq arrow art arviz asciimatics
+asgiref asn1crypto astroid asttokens async-lru async-timeout asyncpg attrs audioread authlib
+autopep8 avro aws-cdk-aws-apigateway aws-cdk-aws-cloudwatch aws-cdk-aws-dynamodb aws-cdk-aws-ec2 aws-cdk-aws-iam aws-cdk-aws-lambda aws-cdk-aws-s3 aws-cdk-aws-sqs
+aws-cdk-core aws-cdk-lib aws-cdk-region-info aws-sam-translator awscli ax-platform azure-ai-formrecognizer azure-ai-textanalytics azure-appconfiguration azure-core
+azure-core-tracing-opentelemetry azure-cosmosdb azure-data-tables azure-eventhub azure-identity azure-keyvault azure-keyvault-certificates azure-keyvault-keys azure-keyvault-secrets azure-mgmt-compute
+azure-mgmt-network azure-mgmt-resource azure-mgmt-storage azure-monitor azure-monitor-opentelemetry azure-servicebus azure-storage-blob azure-storage-file-share azure-storage-queue azure-synapse-artifacts
+babel backcall backoff backports-entry-points-selectable backports-tarfile backports-zoneinfo bambi bandit bcrypt beautifulsoup4
+betamax billiard birdseye black bleach blessed blessings blinker blobfile blosc
+bokeh boltons boto boto3 boto3-stubs botocore botocore-stubs botorch bottle bottleneck
+bqplot brotli brotlicffi build cairocffi cairosvg capstone cartopy catboost category-encoders
+cattrs cbor2 cchardet celery cerberus certifi cffi cfgv cfn-lint chameleon
+channels channels-redis chardet charset-normalizer cheroot cherrypy cleo click click-log cliff
+cloudpickle cmd2 colorama colorcet colorlog commonmark configobj confluent-kafka connexion constructs
+cornice coverage cramjam crayons cron-descriptor croniter cryptography cssselect cssselect2 cssutils
+curio cx-oracle cyclonedx-bom daphne darts dask databases dataclasses-json datadog datasets
+datashader dateparser dbt-core debtcollector decorator defusedxml dirty-equals distlib distributed distro
+distro-info django django-allauth django-annoying django-axes django-braces django-celery django-celery-beat django-celery-results django-compressor
+django-constance django-cors-headers django-crispy-forms django-crontab django-debug-toolbar django-dynamic-preferences django-environ django-extensions django-filter django-guardian
+django-haystack django-health-check django-import-export django-js-asset django-jsonfield django-localflavor django-location-field django-model-utils django-money django-mptt
+django-ninja django-oauth-toolkit django-ordered-model django-otp django-payments django-phonenumber-field django-polymorphic django-prometheus django-ratelimit django-redis
+django-request-logging django-rest-auth django-role-permissions django-silk django-simple-history django-smart-selects django-sql-explorer django-storages django-tables2 django-taggit
+django-tastypie django-timezone-field django-tinymce django-treebeard django-versatileimagefield django-webpack-loader django-widget-tweaks djangorestframework djangorestframework-api-key djangorestframework-simplejwt
+dnspython docker docker-compose dockerpty docopt docutils dramatiq duckdb dulwich durationpy
+dynaconf ecdsa editables editdistance email-validator emoji entrypoints exceptiongroup execnet executing
+fab-classic fabric factory-boy faker fakeredis falcon fastapi fastapi-cache2 fastapi-cli fastapi-health
+fastapi-limiter fastapi-mail fastapi-pagination fastapi-users fastapi-utils fastavro fastparquet feature-engine feedparser ffmpeg-python
+filelock fiona fire flake8 flake8-bugbear flake8-comprehensions flake8-docstrings flask flask-admin flask-apispec
+flask-appbuilder flask-assets flask-babel flask-bcrypt flask-caching flask-classful flask-compress flask-cors flask-debugtoolbar flask-dramatiq
+flask-expects-json flask-jwt-extended flask-limiter flask-login flask-mail flask-marshmallow flask-migrate flask-moment flask-mysqldb flask-oauthlib
+flask-principal flask-restful flask-restplus flask-restx flask-script flask-seasurf flask-session flask-smorest flask-socketio flask-sqlalchemy
+flask-testing flask-wtf flatbuffers flax flit flit-core flower folium fonttools freezegun
+frozenlist fsspec ftfy func-timeout funcy furo fuzzywuzzy gcsfs genshi gensim
+geopandas geopy gevent gin-config gitdb gitpython gluonts google-api-core google-api-python-client google-auth
+google-auth-httplib2 google-auth-oauthlib google-cloud-aiplatform google-cloud-appengine-logging google-cloud-artifact-registry google-cloud-automl google-cloud-bigquery google-cloud-billing google-cloud-build google-cloud-compute
+google-cloud-container google-cloud-core google-cloud-datastore google-cloud-dlp google-cloud-dns google-cloud-error-reporting google-cloud-firestore google-cloud-functions google-cloud-iam google-cloud-kms
+google-cloud-language google-cloud-logging google-cloud-memcache google-cloud-monitoring google-cloud-notebooks google-cloud-oslogin google-cloud-pubsub google-cloud-recommender google-cloud-redis google-cloud-resource-manager
+google-cloud-run google-cloud-scheduler google-cloud-secret-manager google-cloud-spanner google-cloud-speech google-cloud-sqlconnector google-cloud-storage google-cloud-tasks google-cloud-texttospeech google-cloud-trace
+google-cloud-translate google-cloud-videointelligence google-cloud-vision google-cloud-webrisk googleapis-common-protos gpytorch graphene graphene-django graphene-sqlalchemy graphql-core
+graphql-relay graphviz great-expectations greenlet grpc-stubs grpcio grpcio-health-checking grpcio-reflection grpcio-status grpcio-tools
+gunicorn h11 h2 h5py halo hatch-vcs hatchling hdbscan heartrate holidays
+holoviews hpack html2text html5lib httpcore httplib2 httpretty httptools httpx httpx-oauth
+httpx-sse huey hug huggingface-hub humanfriendly humanize hvac hvplot hydra-core hypercorn
+hyperframe hyperopt hypothesis ibm-db icecream identify idna igraph imageio imagesize
+imbalanced-learn importlib-metadata importlib-resources iniconfig inquirer installer invoke ipykernel ipyleaflet ipympl
+ipyparallel ipython ipython-genutils ipywidgets isodate isort itsdangerous jax jedi jeepney
+jellyfish jinja-partials jinja2 jinja2-simple-tags jinja2-time jinja2schema jmespath joblib jsonpatch jsonpointer
+jsonschema jupyter jupyter-book jupyter-client jupyter-console jupyter-core jupyter-events jupyter-lsp jupyter-server jupyter-server-proxy
+jupyter-server-terminals jupyterlab jupyterlab-git jupyterlab-lsp jupyterlab-pygments jupyterlab-server jupyterlab-widgets jupytext jwcrypto kafka-python
+kaleido keras keyring keystone-engine kombu levenshtein librosa license-expression lightgbm logfire
+loguru logzero lxml lz4 mako markdown markdown-it-py markupsafe marshmallow marshmallow-dataclass
+marshmallow-sqlalchemy matplotlib matplotlib-inline mdurl mike missingno mistune mixer mkdocs mkdocs-material
+mkdocstrings mlflow mlxtend mock molecule more-itertools motor moviepy msal msgpack
+msgspec msrest multidict multipart mypy mypy-boto3-s3 mypy-extensions mypy-protobuf mysql-connector-python mysqlclient
+myst-parser nbclient nbconvert nbdime nbformat nbsphinx nbval netaddr netcdf4 netifaces
+networkx nevergrad newrelic nltk nodeenv nose notebook nox numba numexpr
+numpy numpy-financial oauth2client oauthlib odfpy omegaconf onnx onnxruntime opencv-python opencv-python-headless
+openpyxl opentelemetry-api opentelemetry-distribution opentelemetry-exporter-console opentelemetry-exporter-jaeger opentelemetry-exporter-otlp opentelemetry-exporter-otlp-proto-grpc opentelemetry-exporter-otlp-proto-http opentelemetry-exporter-zipkin opentelemetry-instrumentation
+opentelemetry-instrumentation-aiohttp-client opentelemetry-instrumentation-asgi opentelemetry-instrumentation-botocore opentelemetry-instrumentation-celery opentelemetry-instrumentation-django opentelemetry-instrumentation-fastapi opentelemetry-instrumentation-flask opentelemetry-instrumentation-grpc opentelemetry-instrumentation-httpx opentelemetry-instrumentation-jinja2
+opentelemetry-instrumentation-kafka-python opentelemetry-instrumentation-logging opentelemetry-instrumentation-psycopg2 opentelemetry-instrumentation-pymongo opentelemetry-instrumentation-redis opentelemetry-instrumentation-requests opentelemetry-instrumentation-sqlalchemy opentelemetry-instrumentation-starlette opentelemetry-instrumentation-urllib3 opentelemetry-instrumentation-wsgi
+opentelemetry-proto opentelemetry-sdk opentelemetry-semantic-conventions opentelemetry-test-utils opentelemetry-util-http optax optuna optuna-dashboard orjson ormar
+oslo-config oslo-i18n oslo-utils packaging pandas pandas-datareader pandas-gbq pandas-profiling pandas-stubs pandasql
+pandera pandocfilters panel papermill paramiko parse parsedatetime parsel parso passlib
+pathspec pbr pdfminer-six pdm pdm-backend pdoc peewee peewee-migrate pefile pendulum
+pexpect pika pillow pip pip-audit pip-licenses pip-tools pipenv pkginfo platformdirs
+playwright plotly plotnine pluggy plumbum pmdarima poetry poetry-core polars polyleven
+pony pre-commit prettytable progressbar2 prometheus-client prompt-toolkit propcache prophet protobuf protoc-gen-validate
+psutil psycopg psycopg-binary psycopg-pool psycopg2 psycopg2-binary ptyprocess pulumi pulumi-aws pulumi-azure-native
+pure-eval py-cpuinfo pyarrow pyasn1 pyasn1-modules pycodestyle pycparser pycryptodome pycryptodomex pydantic
+pydantic-core pydantic-settings pydash pydocstyle pydot pydub pyexcel pyexcel-ods pyfakefs pyfiglet
+pyflakes pyfunctional pygit2 pygithub pygments pygraphviz pyjanitor pyjwt pylint pymc
+pymdown-extensions pymongo pymssql pymysql pynacl pyodbc pyopenssl pyparsing pypdf pypdf2
+pyphen pypng pyproj pyproject-hooks pyquery pyramid pyre-extensions pyright pyro-ppl pysnooper
+pytensor pytest pytest-asyncio pytest-benchmark pytest-cases pytest-clarity pytest-click pytest-codspeed pytest-console-scripts pytest-cov
+pytest-datadir pytest-deadfixtures pytest-describe pytest-django pytest-docker pytest-env pytest-examples pytest-flask pytest-forked pytest-html
+pytest-httpserver pytest-httpx pytest-icdiff pytest-instafail pytest-lazy-fixture pytest-memray pytest-metadata pytest-mock pytest-mysql pytest-order
+pytest-picked pytest-playwright pytest-postgresql pytest-pretty pytest-profiling pytest-randomly pytest-redis pytest-repeat pytest-rerunfailures pytest-selenium
+pytest-snapshot pytest-split pytest-subtests pytest-sugar pytest-testmon pytest-timeout pytest-timeouts pytest-vcr pytest-virtualenv pytest-watch
+pytest-xdist pytest-xprocess pytest-yaml python-barcode python-crontab python-dateutil python-decouple python-docx python-dotenv python-gnupg
+python-igraph python-jose python-json-logger python-levenshtein python-magic python-multipart python-rapidjson python-slugify pytimeparse pytz
+pyupgrade pyviz-comms pywin32 pywin32-ctypes pyyaml pyyaml-env-tag pyzmq qrcode questionary rapidfuzz
+rasterio ray readme-renderer redis regex reportlab requests requests-cache requests-file requests-mock
+requests-oauthlib requests-toolbelt requests-unixsocket resolvelib responses retry retrying reuse rich rich-argparse
+rich-click rich-toolkit rq rsa rtree ruamel-yaml ruamel-yaml-clib ruff s3cmd s3fs
+s3transfer safetensors safety samtranslator scapy schedule scikit-image scikit-learn scipy scrapy
+seaborn seasonal secretstorage segno selectolax selenium semver send2trash sentence-transformers sentry-sdk
+setuptools setuptools-scm sh shap shapely shellingham simplejson six skimpy sktime
+smmap sniffio snowballstemmer snowflake-connector-python soundfile soupsieve spacy spdx-tools sphinx sphinx-argparse
+sphinx-autobuild sphinx-autodoc-typehints sphinx-book-theme sphinx-copybutton sphinx-design sphinx-gallery sphinx-jsonschema sphinx-multiversion sphinx-notfound-page sphinx-rtd-theme
+sphinx-tabs sphinx-togglebutton sphinxcontrib-apidoc sphinxcontrib-applehelp sphinxcontrib-devhelp sphinxcontrib-htmlhelp sphinxcontrib-httpdomain sphinxcontrib-jsmath sphinxcontrib-napoleon sphinxcontrib-plantuml
+sphinxcontrib-programoutput sphinxcontrib-qthelp sphinxcontrib-serializinghtml sphinxcontrib-spelling spinners splinter sqlalchemy sqlalchemy-utils sqlglot sqlmodel
+sqlparse sse-starlette sseclient-py stack-data starlette starlette-context starlette-exporter statsd statsmodels stevedore
+stopit strawberry-graphql strictyaml structlog svglib sympy syrupy tables tablib tabulate
+taskiq tenacity tensorflow termcolor terminado testcontainers text-unidecode textblob textual textual-dev
+textual-plotext thefuzz threadpoolctl thrift tifffile tiktoken time-machine timeout-decorator tinycss2 tokenizers
+toml tomli tomli-w tomlkit toolbelt toolz torch torchaudio torchvision tornado
+tortoise-orm tox tqdm traitlets trio trogon truststore tslearn twine twisted
+typer typer-cli typer-config types-jsonschema types-protobuf types-python-dateutil types-pyyaml types-redis types-requests types-setuptools
+types-toml types-urllib3 typing-extensions typing-inspect typing-inspection typing-utils tzdata tzlocal ujson umap-learn
+unicorn unidecode urllib3 urwid uvicorn uvloop vcrpy versioneer vine virtualenv
+voila voluptuous w3lib waitress wandb watchdog wcwidth weasyprint webargs webencodings
+websockets werkzeug wheel widgetsnbextension wmi wsproto wtforms xarray xgboost xlrd
+xlsxwriter xmltodict yamlfix yamllint yapf yarl yaspin ydata-profiling zarr zeroconf
+zipp zopfli zstandard

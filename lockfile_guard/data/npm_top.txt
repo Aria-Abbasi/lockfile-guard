@@ -1,0 +1,185 @@
+# lockfile-guard typosquat corpus - npm
+# provenance: Curated allowlist of the most-deployed npm packages, assembled from public
+#   2023 registry download rankings and the dependency trees of widely deployed web
+#   frameworks. Includes the official scoped families listed below; entries are canonical
+#   registry names. It is a curated baseline, not a mirror of the full index.
+# generated: 2023-08-06
+# count: 1084
+#
+# Official npm scopes used for scope-confusion detection.
+# scope: @babel
+# scope: @types
+# scope: @angular
+# scope: @angular-devkit
+# scope: @vue
+# scope: @vueuse
+# scope: @nestjs
+# scope: @aws-sdk
+# scope: @emotion
+# scope: @mui
+# scope: @material-ui
+# scope: @radix-ui
+# scope: @testing-library
+# scope: @reduxjs
+# scope: @tanstack
+# scope: @sentry
+# scope: @prisma
+# scope: @playwright
+# scope: @cypress
+# scope: @storybook
+# scope: @jest
+# scope: @typescript-eslint
+# scope: @eslint
+# scope: @eslint-community
+# scope: @rollup
+# scope: @vitejs
+# scope: @swc
+# scope: @sveltejs
+# scope: @astrojs
+# scope: @nuxtjs
+# scope: @remix-run
+# scope: @solidjs
+# scope: @hapi
+# scope: @koa
+# scope: @fastify
+# scope: @loopback
+# scope: @microsoft
+# scope: @ts-morph
+# scope: @formatjs
+# scope: @graphql-tools
+# scope: @graphql-codegen
+# scope: @apollo
+# scope: @socket.io
+# scope: @chakra-ui
+# scope: @headlessui
+# scope: @heroicons
+# scope: @fortawesome
+# scope: @dnd-kit
+# scope: @react-spring
+# scope: @changesets
+# scope: @nrwl
+# scope: @oclif
+# scope: @inquirer
+# scope: @xmldom
+# scope: @grpc
+# scope: @mapbox
+# scope: @vitest
+# scope: @wdio
+# scope: @commitlint
+# scope: @keyv
+# scope: @mikro-orm
+# scope: @sequelize
+# scope: @tauri-apps
+# scope: @sinonjs
+#
+# Format: '#' lines are metadata, scope declarations, or comments; remaining
+# whitespace-separated tokens are package names. scripts/build_corpus.py validates it.
+@angular-devkit/build-angular @angular-devkit/core @angular-devkit/schematics @angular/animations @angular/cdk @angular/cli @angular/common @angular/compiler @angular/compiler-cli @angular/core
+@angular/flex-layout @angular/forms @angular/localize @angular/material @angular/platform-browser @angular/platform-browser-dynamic @angular/pwa @angular/router @angular/service-worker @apollo/client
+@apollo/federation @apollo/gateway @apollo/server @astrojs/node @astrojs/react @aws-sdk/abort-controller @aws-sdk/client-athena @aws-sdk/client-cloudformation @aws-sdk/client-cloudwatch @aws-sdk/client-cloudwatch-logs
+@aws-sdk/client-cognito-identity @aws-sdk/client-dynamodb @aws-sdk/client-ec2 @aws-sdk/client-glue @aws-sdk/client-iam @aws-sdk/client-kms @aws-sdk/client-lambda @aws-sdk/client-opensearch @aws-sdk/client-rds @aws-sdk/client-s3
+@aws-sdk/client-secrets-manager @aws-sdk/client-ses @aws-sdk/client-sfn @aws-sdk/client-sns @aws-sdk/client-sqs @aws-sdk/client-ssm @aws-sdk/client-sts @aws-sdk/credential-provider-node @aws-sdk/credential-providers @aws-sdk/lib-dynamodb
+@aws-sdk/lib-storage @aws-sdk/middleware-retry @aws-sdk/protocol-http @aws-sdk/s3-request-presigner @aws-sdk/signature-v4 @aws-sdk/types @aws-sdk/util-dynamodb @babel/cli @babel/code-frame @babel/compat-data
+@babel/core @babel/eslint-parser @babel/generator @babel/helper-module-imports @babel/highlight @babel/node @babel/parser @babel/plugin-proposal-class-properties @babel/plugin-proposal-object-rest-spread @babel/plugin-syntax-dynamic-import
+@babel/plugin-transform-modules-commonjs @babel/plugin-transform-runtime @babel/preset-env @babel/preset-flow @babel/preset-react @babel/preset-stage-2 @babel/preset-typescript @babel/register @babel/runtime @babel/template
+@babel/traverse @babel/types @chakra-ui/hooks @chakra-ui/icons @chakra-ui/react @chakra-ui/system @chakra-ui/theme @changesets/cli @commitlint/cli @commitlint/config-conventional
+@cypress/code-coverage @cypress/react @cypress/request @cypress/vue @cypress/webpack-dev-server @cypress/webpack-preprocessor @cypress/xvfb @dnd-kit/core @dnd-kit/sortable @dnd-kit/utilities
+@emotion/babel-plugin @emotion/cache @emotion/css @emotion/hash @emotion/is-prop-valid @emotion/jest @emotion/memoize @emotion/native @emotion/primitives @emotion/react
+@emotion/serialize @emotion/sheet @emotion/styled @emotion/unitless @emotion/utils @eslint-community/eslint-utils @eslint-community/regexpp @eslint/eslintrc @eslint/js @fastify/compress
+@fastify/cookie @fastify/cors @fastify/helmet @fastify/jwt @fastify/multipart @fastify/rate-limit @fastify/redis @fastify/session @fastify/static @fastify/swagger
+@fastify/view @fastify/websocket @formatjs/intl @fortawesome/fontawesome-svg-core @fortawesome/free-solid-svg-icons @fortawesome/react-fontawesome @graphql-codegen/cli @graphql-codegen/core @graphql-codegen/introspection @graphql-codegen/typescript
+@graphql-codegen/typescript-operations @graphql-codegen/typescript-react-apollo @graphql-tools/schema @graphql-tools/utils @grpc/grpc-js @grpc/proto-loader @hapi/boom @hapi/hapi @hapi/inert @hapi/joi
+@hapi/vision @headlessui/react @headlessui/vue @heroicons/react @inquirer/confirm @inquirer/prompts @jest/core @jest/globals @jest/reporters @jest/transform
+@jest/types @keyv/redis @koa/cors @koa/router @loopback/boot @loopback/context @loopback/core @loopback/repository @loopback/rest @loopback/testlab
+@mapbox/node-pre-gyp @material-ui/core @material-ui/icons @material-ui/lab @microsoft/api-extractor @mikro-orm/cli @mikro-orm/core @mikro-orm/postgresql @mui/base @mui/icons-material
+@mui/lab @mui/material @mui/private-theming @mui/styled-engine @mui/styles @mui/system @mui/types @mui/utils @mui/x-data-grid @mui/x-date-pickers
+@nestjs/axios @nestjs/bull @nestjs/cache-manager @nestjs/cli @nestjs/common @nestjs/config @nestjs/core @nestjs/event-emitter @nestjs/graphql @nestjs/jwt
+@nestjs/mapped-types @nestjs/microservices @nestjs/mongoose @nestjs/passport @nestjs/platform-express @nestjs/platform-socket.io @nestjs/schedule @nestjs/schematics @nestjs/serve-static @nestjs/swagger
+@nestjs/terminus @nestjs/testing @nestjs/throttler @nestjs/typeorm @nestjs/websockets @nrwl/cli @nrwl/jest @nrwl/linter @nrwl/next @nrwl/node
+@nrwl/react @nrwl/tao @nrwl/workspace @nuxtjs/auth-next @nuxtjs/axios @nuxtjs/tailwindcss @oclif/core @oclif/plugin-help @oclif/plugin-plugins @oclif/test
+@playwright/test @prisma/client @prisma/engines @prisma/instrumentation @radix-ui/colors @radix-ui/react-accordion @radix-ui/react-alert-dialog @radix-ui/react-avatar @radix-ui/react-checkbox @radix-ui/react-collapsible
+@radix-ui/react-dialog @radix-ui/react-dropdown-menu @radix-ui/react-icons @radix-ui/react-label @radix-ui/react-navigation-menu @radix-ui/react-popover @radix-ui/react-progress @radix-ui/react-radio-group @radix-ui/react-scroll-area @radix-ui/react-select
+@radix-ui/react-separator @radix-ui/react-slot @radix-ui/react-switch @radix-ui/react-tabs @radix-ui/react-toast @radix-ui/react-toggle @radix-ui/react-tooltip @radix-ui/react-visually-hidden @react-spring/web @redux-devtools/extension
+@redux-saga/core @redux-saga/testing-utils @reduxjs/toolkit @remix-run/node @remix-run/react @remix-run/server-runtime @rollup/plugin-alias @rollup/plugin-babel @rollup/plugin-commonjs @rollup/plugin-json
+@rollup/plugin-node-resolve @rollup/plugin-replace @rollup/plugin-typescript @rollup/pluginutils @sentry/apm @sentry/browser @sentry/cli @sentry/core @sentry/hub @sentry/integrations
+@sentry/minimal @sentry/nextjs @sentry/node @sentry/react @sentry/tracing @sentry/types @sentry/utils @sentry/vue @sentry/webpack-plugin @sequelize/core
+@sinonjs/fake-timers @socket.io/component-emitter @socket.io/redis-adapter @solidjs/router @storybook/addon-a11y @storybook/addon-actions @storybook/addon-backgrounds @storybook/addon-controls @storybook/addon-docs @storybook/addon-essentials
+@storybook/addon-interactions @storybook/addon-links @storybook/addon-storyshots @storybook/addon-viewport @storybook/builder-webpack5 @storybook/cli @storybook/core-common @storybook/core-server @storybook/html @storybook/manager-webpack5
+@storybook/nextjs @storybook/node-logger @storybook/preview-web @storybook/react @storybook/store @storybook/testing-library @storybook/vue3 @sveltejs/adapter-node @sveltejs/kit @sveltejs/vite-plugin-svelte
+@swc/cli @swc/core @swc/helpers @swc/jest @tanstack/match-sorter-utils @tanstack/query-core @tanstack/query-devtools @tanstack/react-form @tanstack/react-query @tanstack/react-router
+@tanstack/react-table @tanstack/react-virtual @tanstack/router-core @tanstack/solid-query @tanstack/table-core @tanstack/vue-query @tauri-apps/api @tauri-apps/cli @testing-library/angular @testing-library/cypress
+@testing-library/dom @testing-library/jest-dom @testing-library/jest-native @testing-library/preact @testing-library/react @testing-library/react-hooks @testing-library/svelte @testing-library/user-event @testing-library/vue @ts-morph/bootstrap
+@tsconfig/node16 @tsconfig/node18 @tsconfig/node20 @tsconfig/recommended @tsconfig/strictest @types/bcrypt @types/braces @types/chai @types/classnames @types/commander
+@types/cookie-parser @types/cors @types/debug @types/dotenv @types/estree @types/express @types/fs-extra @types/glob @types/hast @types/helmet
+@types/istanbul-lib-coverage @types/istanbul-lib-instrument @types/istanbul-lib-report @types/istanbul-reports @types/jasmine @types/jest @types/js-yaml @types/json-schema @types/json5 @types/jsonwebtoken
+@types/lodash @types/mdast @types/micromatch @types/minimatch @types/mocha @types/mongoose @types/morgan @types/ms @types/mysql @types/node
+@types/node-fetch @types/normalize-package-data @types/parse5 @types/passport @types/pg @types/prettier @types/react @types/react-dom @types/react-redux @types/react-router-dom
+@types/redis @types/resolve @types/rimraf @types/semver @types/sqlite3 @types/stack-utils @types/styled-components @types/tar @types/tough-cookie @types/trusted-types
+@types/unist @types/uuid @types/validator @types/webpack @types/webpack-dev-server @types/whatwg-url @types/ws @types/yargs @types/yauzl @types/zen-observable
+@typescript-eslint/eslint-plugin @typescript-eslint/parser @typescript-eslint/scope-manager @typescript-eslint/type-utils @typescript-eslint/types @typescript-eslint/typescript-estree @typescript-eslint/utils @typescript-eslint/visitor-keys @vitejs/plugin-legacy @vitejs/plugin-react
+@vitejs/plugin-vue @vitejs/plugin-vue-jsx @vitest/coverage-v8 @vitest/ui @vue/cli-plugin-babel @vue/cli-plugin-eslint @vue/cli-plugin-router @vue/cli-plugin-typescript @vue/cli-plugin-unit-jest @vue/cli-plugin-vuex
+@vue/cli-service @vue/compiler-core @vue/compiler-dom @vue/compiler-sfc @vue/reactivity @vue/runtime-core @vue/runtime-dom @vue/server-renderer @vue/shared @vue/test-utils
+@vueuse/core @vueuse/shared @wdio/cli @wdio/local-runner @wdio/mocha-framework @xmldom/xmldom adm-zip agenda agents ajv
+ajv-formats ajv-keywords amqp-connection-manager amqplib ansi-colors anymatch api-extractor apollo-client apollo-server apollo-server-express
+archiver arg argon2 astro autoprefixer ava avsc axe-core axios babel-jest
+babel-loader backbone bcrypt bcryptjs bee-queue better-sqlite3 bindings body-parser bookshelf bootstrap
+braces bson buffer-crc32 bull bundlesize bunyan bytes c8 cac cache-loader
+cache-manager camelcase camelcase-keys caporal chai chalk change-case changesets cheerio chokidar
+chokidar-cli chrome-launcher class-transformer class-validator classnames clean-webpack-plugin cli-color cli-progress clone clone-deep
+clsx colors commander commitlint compress-commons compression compression-webpack-plugin concurrently config connect
+connect-flash connect-mongo connect-redis convict cookie cookie-parser cookie-session copy-webpack-plugin cors cosmiconfig
+crc-32 crc32-stream cron cron-parser cross-env cross-fetch crypto-js css-loader cssnano csv-parse
+csv-parser csv-stringify cuid cypress date-fns dayjs debug decompress decompress-tar decompress-unzip
+deep-equal deepmerge del del-cli depcheck dependency-cruiser dexie dom-serializer domhandler domutils
+dot-prop dotenv dotenv-cli dotenv-expand dotenv-webpack drizzle-kit drizzle-orm effect electron electron-builder
+electron-store electron-updater ember-cli ember-source emittery engine.io engine.io-client engine.io-parser enquirer entities
+env-cmd enzyme enzyme-adapter-react-16 esbuild esbuild-wasm eslint eslint-config-airbnb eslint-config-airbnb-base eslint-config-next eslint-config-prettier
+eslint-config-react-app eslint-import-resolver-node eslint-import-resolver-typescript eslint-import-resolver-webpack eslint-module-utils eslint-plugin-compat eslint-plugin-import eslint-plugin-jest eslint-plugin-jsdoc eslint-plugin-jsx-a11y
+eslint-plugin-n eslint-plugin-node eslint-plugin-prettier eslint-plugin-promise eslint-plugin-react eslint-plugin-react-hooks eslint-plugin-react-refresh eslint-plugin-simple-import-sort eslint-plugin-storybook eslint-plugin-testing-library
+eslint-plugin-unicorn eslint-plugin-vue eslint-scope eslint-utils eslint-visitor-keys eslint-webpack-plugin eventemitter3 events exceljs execa
+expect expect-puppeteer exports-loader express express-jwt express-session extend fast-csv fast-deep-equal fast-glob
+fast-json-stable-stringify fast-xml-parser fastify faye-websocket file-loader fill-range find-up flat flatted follow-redirects
+fork-ts-checker-webpack-plugin form-data formdata-node fp-ts framer-motion fs-extra fs-minipass fsevents gatsby glob
+global-jsdom globby gluegun got graceful-fs graphql graphql-tag graphql-tools graphql-yoga grpc
+hapi happy-dom hard-source-webpack-plugin he helmet html-loader html-webpack-plugin htmlparser2 http-proxy http-proxy-agent
+http-proxy-middleware https-proxy-agent husky i18next i18next-browser-languagedetector i18next-http-backend inflection ini inquirer io-ts
+ioredis ioredis-mock is-glob is-number isemail isomorphic-fetch istanbul istanbul-lib-coverage istanbul-lib-instrument istanbul-reports
+jasmine jasmine-core jest jest-axe jest-cli jest-environment-jsdom jest-environment-node jest-extended jest-junit jest-sonar-reporter
+jest-watch-typeahead joi jose jotai jquery js-yaml jsdom json-schema-to-typescript json-stable-stringify json5
+jsonc-parser jsonpath jsonpath-plus jsonpointer jsonwebtoken jspdf jszip jwks-rsa kafka-node kafkajs
+karma karma-chrome-launcher karma-coverage karma-jasmine keyv kleur knex knip koa kue
+ky kysely lerna less level leveldown levelup license-checker lighthouse lilconfig
+lint-staged listr listr2 locate-path lodash lodash-es log4js loglevel lowdb lru-cache
+lucide-react luxon madge make-dir memfs meow merge micromatch mini-css-extract-plugin minimatch
+minimist minipass minizlib mitt mkdirp mobx mobx-react mobx-react-lite mocha moment
+moment-timezone mongodb mongodb-memory-server mongoose morgan mqtt ms msgpackr mysql mysql2
+nan nanoid nats nedb needle next nock node-addon-api node-cache node-cron
+node-fetch node-gyp node-gyp-build node-pre-gyp node-schedule node-stream-zip node-watch nodemon nopt normalize-url
+npm npm-bundled npm-check npm-check-updates npm-conf npm-install-checks npm-lifecycle npm-normalize-package-bin npm-package-arg npm-packlist
+npm-pick-manifest npm-registry-fetch npm-run-all npm-run-path npm-watch npmlog null-loader nuxt nx nyc
+object-assign objection oclif onchange optimize-css-assets-webpack-plugin ora os-tmpdir p-all p-any p-defer
+p-finally p-limit p-locate p-map p-map-series p-queue p-retry p-timeout p-try pacote
+papaparse parcel parcel-bundler parse5 passport passport-github2 passport-google-oauth20 passport-jwt passport-local pdf-lib
+pdfkit pg pg-native pg-pool pg-query-stream picocolors picomatch pify pinia pino
+pino-http pino-multi-stream pino-pretty playwright playwright-core pluralize pnpm popper.js postcss postcss-loader
+postgres pouchdb prebuild-install prettier pretty-bytes prisma progress prompts protobufjs protractor
+proxy-agent proxy-from-env puppeteer puppeteer-core qs query-string ramda raw-loader rc react
+react-app-polyfill react-beautiful-dnd react-bootstrap react-dev-utils react-dnd react-dom react-error-boundary react-feather react-grid-layout react-helmet
+react-helmet-async react-i18next react-icons react-intl react-modal react-motion react-redux react-resizable react-router react-router-dom
+react-scripts react-select react-split-pane react-spring react-table react-test-renderer react-transition-group react-virtualized react-window readdirp
+recoil redis redux redux-logger redux-persist redux-saga redux-thunk remix request request-promise
+request-promise-native restify rhea rimraf rollup rollup-plugin-terser rollup-plugin-visualizer rxjs sade sane
+sass sass-loader sax saxes semver semver-compare semver-diff semver-regex sequelize sequelize-cli
+serialize-javascript shelljs shortid shx signale sinon size-limit slugify snakecase-keys snowpack
+socket.io socket.io-adapter socket.io-client socket.io-parser socket.io-redis sockjs sockjs-client solid-js source-map-explorer source-map-loader
+sqlite3 standard style-loader styled-components styled-system stylelint stylelint-config-prettier stylelint-config-standard stylelint-order stylelint-scss
+stylus superagent superjson superstruct supertest svelte swr tailwind-merge tailwindcss tap
+tape tar tar-fs tar-stream temp terser-webpack-plugin thread-loader thrift tiny-emitter tmp
+tmp-promise to-regex-range tough-cookie trash ts-jest ts-json-schema-generator ts-loader ts-morph ts-node ts-node-dev
+tsc-watch tsconfig-paths tslib tsup tsx tunnel tunnel-agent turbo type-fest type-graphql
+typedoc typeorm typescript typescript-json-schema ulid underscore undici unique-filename unique-slug unzipper
+url-loader url-parse uuid uvu valibot validator valtio vite vitest vue
+vue-loader vue-router vuex watchpack webdriverio webpack webpack-bundle-analyzer webpack-cli webpack-dev-middleware webpack-dev-server
+webpack-hot-middleware webpack-manifest-plugin webpack-merge webpack-node-externals webpack-sources websocket-stream whatwg-url winston winston-daily-rotate-file ws
+xlsx xml2js xpath yaml yargs yargs-parser yarn yauzl yazl yup
+zeromq zip-stream zod zustand
