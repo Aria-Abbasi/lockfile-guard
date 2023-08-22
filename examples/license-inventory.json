@@ -1,0 +1,50 @@
+{
+  "packages": [
+    {
+      "ecosystem": "pypi",
+      "name": "certifi",
+      "version": "2023.7.22",
+      "license": "MPL-2.0"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "charset-normalizer",
+      "license": "MIT"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "idna",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "markdown-it-py",
+      "license": "MIT"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "mdurl",
+      "license": "MIT"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pygments",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "requests",
+      "license": "Apache-2.0"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "rich",
+      "license": "MIT"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "urllib3",
+      "license": "MIT"
+    }
+  ]
+}

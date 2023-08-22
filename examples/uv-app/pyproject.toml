@@ -1,0 +1,10 @@
+[project]
+name = "uv-app"
+version = "0.1.0"
+description = "Example uv project scanned by lockfile-guard."
+requires-python = ">=3.11"
+dependencies = ["requests>=2.31", "rich>=13.4"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
