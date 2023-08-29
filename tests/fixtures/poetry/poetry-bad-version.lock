@@ -1,0 +1,8 @@
+[[package]]
+name = "attrs"
+version = "23.1.0"
+
+[metadata]
+lock-version = "3.0"
+python-versions = "^3.11"
+content-hash = "abc123"

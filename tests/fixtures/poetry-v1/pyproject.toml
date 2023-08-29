@@ -1,0 +1,10 @@
+[tool.poetry]
+name = "demo-poetry-v1"
+version = "0.1.0"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+attrs = "^23.1"
+
+[tool.poetry.dev-dependencies]
+iniconfig = "^2.0"
